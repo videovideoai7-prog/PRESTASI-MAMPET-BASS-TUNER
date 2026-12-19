@@ -37,7 +37,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Extract Project
-        run: unzip -q Prestasi_Mampet_Bass_Tuner_v1.2.zip
+        run: unzip -q PRESTASI_MAMPET_BASS_TUNER_v1.3_PORTRAIT_DESIGN.zip
 
       - name: Build APK
         working-directory: BassChromaticTuner
